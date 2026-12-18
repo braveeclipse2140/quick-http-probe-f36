@@ -1,0 +1,16 @@
+# Build output
+/quick-http-probe-f36
+/quick-http-probe-f36.exe
+/bin/
+/dist/
+
+# Test and coverage artifacts
+*.test
+*.out
+coverage.*
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
